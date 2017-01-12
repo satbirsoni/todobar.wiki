@@ -9,6 +9,8 @@ Welcome to the todobar wiki!
 - Bottom Righ Button  activates break timer
 - Bottom Left Button  activates work timer
 
+![](https://github.com/satbirsoni/todobar/blob/master/pic.png)
+
 #Building This tool
 You should be on windows. Install Visual studio community edition 2015.
 It's free
